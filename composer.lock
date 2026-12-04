@@ -778,16 +778,16 @@
         },
         {
             "name": "plesk/pm-api-stubs",
-            "version": "18.0.76",
+            "version": "18.0.82",
             "source": {
                 "type": "git",
                 "url": "https://github.com/plesk/pm-api-stubs.git",
-                "reference": "7c43ed16c57db1bad6a51058d80200c37588c8be"
+                "reference": "0714936339d95a5e8fced4ba233926fbb3abc296"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/plesk/pm-api-stubs/zipball/7c43ed16c57db1bad6a51058d80200c37588c8be",
-                "reference": "7c43ed16c57db1bad6a51058d80200c37588c8be",
+                "url": "https://api.github.com/repos/plesk/pm-api-stubs/zipball/0714936339d95a5e8fced4ba233926fbb3abc296",
+                "reference": "0714936339d95a5e8fced4ba233926fbb3abc296",
                 "shasum": ""
             },
             "require": {
@@ -812,9 +812,9 @@
             "description": "Plesk Extensions API PHP files stubs for IDE.",
             "support": {
                 "issues": "https://github.com/plesk/pm-api-stubs/issues",
-                "source": "https://github.com/plesk/pm-api-stubs/tree/18.0.76"
+                "source": "https://github.com/plesk/pm-api-stubs/tree/18.0.82"
             },
-            "time": "2026-02-18T13:03:53+00:00"
+            "time": "2026-11-30T10:03:11+00:00"
         },
         {
             "name": "plesk/zf1",
